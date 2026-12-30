@@ -1,2 +1,5 @@
 # bynbuild-skill
-It is a skill claude for Group Telegram :@Bynux_777
+---
+name: app
+description: It is a skill claude for Group Telegram :@Bynux_777
+---
